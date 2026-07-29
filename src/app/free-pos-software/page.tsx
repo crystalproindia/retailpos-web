@@ -185,7 +185,7 @@ export default function FreePosSoftwarePage() {
           <div>
             <Badge tone="accent">RetailPOS Free 365</Badge>
             <h1 className="mt-5 font-display text-display-md font-bold text-ink sm:text-display-lg lg:text-display-xl">
-              <span className="block text-accent-600">Free Retail POS Software</span>
+              <span className="block text-accent-600">Free Retail POS Software{" "}</span>
               <span className="block">for 365 Days</span>
             </h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-muted">

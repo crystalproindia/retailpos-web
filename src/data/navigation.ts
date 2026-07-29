@@ -6,6 +6,7 @@ import { solutions } from "./solutions";
 import { caseStudiesNavLink } from "./case-studies";
 import { isImplemented } from "@/lib/landing-pages/registry";
 import { groupedIndustries } from "./industry-groups";
+import { freePosPath } from "./free-pos-software";
 
 export const navGroups: NavGroup[] = [
   {
@@ -79,6 +80,7 @@ export const navGroups: NavGroup[] = [
 export const topLevelLinks: NavLink[] = [{ label: "Pricing", href: "/pricing" }];
 
 export const quickLinks: NavLink[] = [
+  { label: "Free POS", href: freePosPath, icon: "BadgePercent" },
   { label: "Pricing", href: "/pricing", icon: "Tag" },
   { label: "Book Demo", href: "/book-demo", icon: "CalendarCheck" },
   { label: "Talk to Sales", href: "/contact", icon: "Phone" },
@@ -87,7 +89,10 @@ export const quickLinks: NavLink[] = [
 export const footerColumns: { title: string; links: NavLink[] }[] = [
   {
     title: "Products",
-    links: products.map((p) => ({ label: p.name, href: `/products/${p.slug}` })),
+    links: [
+      { label: "Free POS Software", href: freePosPath },
+      ...products.map((p) => ({ label: p.name, href: `/products/${p.slug}` })),
+    ],
   },
   {
     title: "Modules",

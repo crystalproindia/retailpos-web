@@ -19,6 +19,7 @@ import { CmsSeoEnhancements } from "@/components/seo/CmsSeoEnhancements";
 import { faqJsonLd } from "@/lib/seo/jsonld";
 import { ButtonLink } from "@/components/ui/Button";
 import { TalkToSalesButton } from "@/components/forms/TalkToSalesModal";
+import { FreePosInlineCta } from "@/components/marketing/FreePosInlineCta";
 import { Icon } from "@/components/ui/Icon";
 import { TrustMetrics } from "@/components/trust/TrustMetrics";
 import { ClientLogoWall } from "@/components/trust/ClientLogoWall";
@@ -81,7 +82,7 @@ const comparisonRows = [
 
 const pricingFaqs: Faq[] = [
   { question: "Why isn't there a public price list?", answer: "Because honest retail pricing depends on scope. A single-counter kirana and a 30-store chain with warehouse and integrations are different projects, and a flat tier would overcharge one or underserve the other. We quote your configuration specifically." },
-  { question: "Is there a free trial?", answer: "Demos are free and hands-on with your own item sample. Trial arrangements are discussed during the pricing conversation based on your scenario." },
+  { question: "Is there a free trial?", answer: "RetailPOS Free 365 is available as a dedicated Free POS entry journey. Demos remain available for retailers who want a guided walkthrough before choosing the right plan or rollout scope." },
   { question: "Are there hidden costs later?", answer: "The quotation itemises software, implementation, training and support so you can see each component. Changes in scope — new stores or modules — are priced the same transparent way." },
 ];
 
@@ -111,6 +112,7 @@ export default async function PricingPage() {
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <ButtonLink href="/book-demo" size="lg">Request Pricing in a Demo</ButtonLink>
+                <ButtonLink href="/free-pos-software" variant="secondary" size="lg">Explore Free POS</ButtonLink>
                 <TalkToSalesButton trigger="pricing_page" variant="ghost" size="lg">Talk to Sales</TalkToSalesButton>
               </div>
             </div>
@@ -154,6 +156,10 @@ export default async function PricingPage() {
           ))}
         </ul>
       </Section>
+      <FreePosInlineCta
+        title="Evaluating before a scoped quote?"
+        description="Start with the Free POS Software page to understand the 365-day entry journey, then request pricing when store count, modules and rollout scope are ready."
+      />
       <Section tone="white" className="py-12 sm:py-16">
         <SectionHeading eyebrow="What shapes your quote" title="Six factors that set the number" />
         <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

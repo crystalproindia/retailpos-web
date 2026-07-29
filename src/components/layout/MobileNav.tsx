@@ -343,7 +343,10 @@ export function MobileNav({
             {/* Sticky conversion bar */}
             <div className="shrink-0 border-t border-line bg-white p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
               <div className="grid grid-cols-2 gap-2">
-                <ButtonLink href={primaryCtas.bookDemo.href} onClick={closeNav} size="lg">
+                <ButtonLink href={primaryCtas.freePos.href} onClick={closeNav} size="lg" className="col-span-2">
+                  Start Free 365
+                </ButtonLink>
+                <ButtonLink href={primaryCtas.bookDemo.href} onClick={closeNav} variant="ghost" size="lg">
                   {primaryCtas.bookDemo.label}
                 </ButtonLink>
                 <TalkToSalesButton trigger="mobile_nav" onClick={closeNav} variant="ghost" size="lg">

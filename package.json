@@ -9,6 +9,7 @@
     "lint": "eslint src",
     "typecheck": "tsc --noEmit",
     "test:talk-to-sales": "node scripts/verify-talk-to-sales-popup.mjs",
+    "test:free-pos": "node scripts/verify-free-pos-landing.mjs",
     "cms:export": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types scripts/export-cms-content.mjs",
     "format": "prettier --write \"src/**/*.{ts,tsx,css}\""
   },
