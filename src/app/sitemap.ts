@@ -104,6 +104,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/solutions",
     "/blog",
     "/case-studies",
+    "/free-pos-software",
     "/about",
     "/contact",
     "/pricing",
