@@ -101,6 +101,9 @@ export function Header({
         </div>
 
         <div className="hidden items-center gap-2 lg:flex">
+          <ButtonLink href={primaryCtas.freePos.href} size="sm">
+            {primaryCtas.freePos.label}
+          </ButtonLink>
           <TalkToSalesButton trigger="desktop_nav" variant="ghost" size="sm">
             {primaryCtas.talkToSales.label}
           </TalkToSalesButton>

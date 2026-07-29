@@ -28,6 +28,9 @@ export function Hero({ content }: { content?: CmsHeroContent | null }) {
             <ButtonLink href={content?.secondaryCta?.href ?? primaryCtas.requestPricing.href} variant="ghost" size="lg">
               {content?.secondaryCta?.label ?? primaryCtas.requestPricing.label}
             </ButtonLink>
+            <ButtonLink href={primaryCtas.freePos.href} variant="secondary" size="lg">
+              Free POS 365
+            </ButtonLink>
           </div>
           <p className="mt-5 text-sm text-ink-muted">
             Single store to enterprise chain · GST-ready · Works offline

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">RetailPOS Free 365</title>
+  <desc id="desc">Free retail POS software landing page artwork with receipt, barcode and day 365 motif.</desc>
+  <rect width="1200" height="630" fill="#FDFBF4"/>
+  <rect x="68" y="66" width="1064" height="498" rx="34" fill="#0F1B2D"/>
+  <path d="M121 134h958M121 486h958" stroke="#F26B1D" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+  <text x="124" y="186" fill="#FB8A3C" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="4">RETAILPOS FREE 365</text>
+  <text x="124" y="278" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800">Free Retail POS</text>
+  <text x="124" y="354" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800">Software for 365 Days</text>
+  <text x="126" y="416" fill="#DCE6FD" font-family="Arial, Helvetica, sans-serif" font-size="28">Billing - Products - Inventory - Barcodes - Customers</text>
+  <g transform="translate(786 132)">
+    <rect width="230" height="330" rx="18" fill="#fff"/>
+    <path d="M0 0h230v30c-14 0-14 12-28 12s-14-12-28-12-14 12-28 12-14-12-28-12-14 12-28 12-14-12-28-12-14 12-28 12S14 30 0 30V0Z" fill="#FDFBF4"/>
+    <text x="28" y="88" fill="#0F1B2D" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">DAY 365</text>
+    <rect x="28" y="118" width="174" height="12" rx="6" fill="#F26B1D"/>
+    <rect x="28" y="154" width="120" height="10" rx="5" fill="#E5E8EF"/>
+    <rect x="28" y="184" width="164" height="10" rx="5" fill="#E5E8EF"/>
+    <rect x="28" y="214" width="98" height="10" rx="5" fill="#E5E8EF"/>
+    <path d="M28 266h4m8 0h2m8 0h7m8 0h2m9 0h12m8 0h3m9 0h6m9 0h2m9 0h12m8 0h3m9 0h6m9 0h2" stroke="#0F1B2D" stroke-width="12"/>
+  </g>
+</svg>

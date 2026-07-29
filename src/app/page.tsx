@@ -13,6 +13,7 @@ import {
   firstCmsSection,
 } from "@/lib/cms-content-editor";
 import { Hero } from "@/components/sections/home/Hero";
+import { FreePosPromo } from "@/components/sections/home/FreePosPromo";
 import { TrustMetrics } from "@/components/trust/TrustMetrics";
 import { ClientLogoWall } from "@/components/trust/ClientLogoWall";
 import { TrustStrip } from "@/components/sections/home/TrustStrip";
@@ -58,6 +59,7 @@ export default async function HomePage() {
     <>
       <JsonLd data={softwareApplicationJsonLd()} />
       <Hero content={hero} />
+      <FreePosPromo />
       {statsSection ? <CmsContentSections sections={[statsSection]} /> : <TrustMetrics compact />}
       <ClientLogoWall compact tone="paper" />
       <TrustStrip />
